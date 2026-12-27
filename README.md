@@ -19,7 +19,30 @@ Seeking a CSIRT or incident response role where I can apply my SOC experience, s
 | Scripting and Automation for Threat Mitigation | SOC Automation Lab|
 
 ## Tools
-[Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
+
+**SIEM:** Splunk Enterprise Security, Microsoft Sentinel
+
+**EDR/XDR:** Microsoft Defender for Endpoint, CrowdStrike Falcon, Tanium
+
+**SOAR:** Splunk Phantom, Microsoft Sentinel Playbooks
+
+**Network Security:** Wireshark, Nmap, Palo Alto, Zscaler, Cisco Umbrella
+
+**Threat Intelligence:** VirusTotal, AbuseIPDB, MISP, MITRE ATT&CK
+
+**Digital Forensics:** Autopsy, Volatility, FTK Imager, Sysmon
+
+**Vulnerability Management:** Nessus, Qualys, Burp Suite, OWASP ZAP
+
+**Web Security:** OWASP Top 10, API Security, Burp Suite
+
+**Cloud Security:** Microsoft Azure, Microsoft Defender for Cloud, AWS IAM
+
+**Identity & Access Management:** CyberArk, Microsoft Entra ID, Active Directory, Intune
+
+**AI-Assisted Security:** ChatGPT, Security Copilot, Ollama, LangChain
+
+**Scripting & Automation:** Python, PowerShell, Bash, SPL, KQL, Git
 
 ### Network
 <div>
